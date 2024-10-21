@@ -1,5 +1,3 @@
-# Understanding How ceph mgr Modules Work
-
 ## What Is Ceph?
 Ceph is a software-defined distributed storage system used to securely and scalably
 store data. Ceph clusters are made up of various components that all work together to
