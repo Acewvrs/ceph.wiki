@@ -1,7 +1,7 @@
 **In this guide, we’ll show you how to reset your GitHub repository to an earlier commit so you can make changes and apply them as new commits. This is helpful if you need to revise or remove changes from an earlier commit.**
 
 ## Warning
-A hard reset will remove all changes after the specified commit. This can affect collaborators, so be cautious when using this on shared branches like main. We recommend doing this on a personal branch or communicating with your team if you need to reset a shared branch.
+A hard reset will remove all changes after the specified commit. This can affect other collaborators, so be careful when using this on a shared branch like main. It is better to start off using a personal branch when trying this out or communicating with your team before attempting to reset a shared branch.
 
 ## Steps
 1. Clone the Repository (If You Haven't Already)
