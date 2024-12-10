@@ -5,7 +5,7 @@ Here’s my approach to analyzing and resolving this issue:
 ### 1. Understand the Cause
 The warning occurred because PG 4.16 (later referred to as 4.19) was peering, which means that the OSDs in its acting set (OSD 0 and 2) were synchronizing. This could be problematic because while a PG is in a "peering" state, the data it manages may be temporarily unavailable for read or write operations. Additionally, if this affects critical data or occurs frequently, it could degrade the performance and reliability of the Ceph system from the user's perspective.
 
-I believe the changes in the OSD map triggered the re-peering process._
+I believe the changes in the OSD map triggered the re-peering process.
 
 
 ### 2. Investigate Logs
@@ -26,7 +26,7 @@ Run the ceph pg query <pgid> command for PGs stuck in peering to confirm the act
 
 ### 5. Mitigation and Automation
 Set alert statements throughout system for prolonged peering (e.g., longer than 3 minutes).
-Automate a script to query the cluster health (ceph health detail) and log details for prolonged issues.
+Automate a script to query the cluster health (Ceph health detail) and log details for prolonged issues.
 
 
 ### 6. Submit Updates
