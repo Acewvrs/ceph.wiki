@@ -27,6 +27,9 @@ Run the ceph pg query <pgid> command for PGs stuck in peering to confirm the act
 ### 5. Mitigation and Automation
 Set alert statements throughout system for prolonged peering (e.g., longer than 3 minutes).
 Automate a script to query the cluster health (ceph health detail) and log details for prolonged issues.
-6. Submit Updates
-If this is part of a broader test suite (e.g., smoke/basic), ensure the tests account for transient warnings that resolve naturally. Update the test or documentation to note acceptable conditions for temporary warnings.
+
+
+### 6. Submit Updates
+Ensure the tests account for warnings that resolve naturally. Update the test or documentation to understand acceptable conditions for temporary warnings.
+
 Provide logs and analysis to the assignee or relevant stakeholders, explaining why this is not a severe issue unless it becomes persistent.
